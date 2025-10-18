@@ -11,7 +11,8 @@ import { CompBComponent } from './comp-b/comp-b.component';
   declarations: [
     AppComponent,
     CompAComponent,
-    CompBComponent
+    CompBComponent,
+   
   ],
   imports: [
     BrowserModule,
